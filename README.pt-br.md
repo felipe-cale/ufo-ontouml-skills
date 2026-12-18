@@ -5,9 +5,17 @@
 
 **Português** | [English](README.md)
 
-[Agent Skills](https://agentskills.io/) portáteis e agnósticas de plataforma para **modelagem conceitual orientada a ontologias** fundamentada na **Unified Foundational Ontology (UFO: UFO-A, UFO-B, UFO-C)**, **OntoUML 2.0**, **MLT**, **M-OPL** e **gUFO**, integradas à **automação nativa headless e verificação estrutural de projetos Visual Paradigm (`.vpp`)**.
+Este repositório apresenta duas [Agent Skills](https://agentskills.io/) **criadas por Felipe Calé como produção acadêmica do trabalho final da disciplina de Engenharia de Ontologias**, ministrada pela **Profa. Maria Luiza Machado Campos** no Programa de Pós-Graduação em Informática (**PPGI / Instituto de Computação — Universidade Federal do Rio de Janeiro, UFRJ**).
 
-> **Contexto Acadêmico:** Estas skills foram construídas por Felipe Calé como parte do trabalho final da disciplina de **Engenharia de Ontologias** ministrada pela **Profa. Maria Luiza Machado Campos**, no Programa de Pós-Graduação em Informática (**PPGI / Instituto de Computação — Universidade Federal do Rio de Janeiro, UFRJ**), e aplicadas na evolução ontológica do modelo de referência do diário glicêmico [MyGlico](https://github.com/felipe-cale/myglico).
+A criação articula **fundamentação ontológica e automação de ferramentas** para apoiar a análise, a construção e a revisão de modelos conceituais. A skill **`guizzardi-ufo`** reúne protocolos de análise baseados na **Unified Foundational Ontology (UFO-A, UFO-B e UFO-C)**, em **OntoUML 2.0**, **MLT**, **M-OPL** e **gUFO**. A skill **`ontouml-vpp`** reúne procedimentos e scripts para criar, inspecionar e verificar projetos nativos do **Visual Paradigm (`.vpp`)**, com execução sem interface gráfica e integração ao plugin oficial OntoUML.
+
+Desenvolvidas e aplicadas na evolução ontológica do modelo de referência do diário glicêmico [MyGlico](https://github.com/felipe-cale/myglico), as duas skills organizam o conhecimento e os procedimentos produzidos nesse trabalho em recursos reutilizáveis por agentes de IA compatíveis com o padrão `SKILL.md`.
+
+## Contribuição acadêmica
+
+A contribuição deste trabalho consiste na criação das skills, de seus protocolos de análise, referências organizadas e recursos de automação, articulando a literatura de engenharia de ontologias à prática de modelagem assistida por agentes de IA. As teorias, linguagens e ferramentas utilizadas constituem a base conceitual e técnica dessa criação, com seus respectivos créditos preservados.
+
+As skills cumprem funções complementares: `guizzardi-ufo` apoia a justificativa das decisões conceituais; `ontouml-vpp` apoia sua materialização e conferência no Visual Paradigm. A verificação estrutural oferece evidências sobre o modelo, enquanto a adequação ontológica exige análise fundamentada do domínio.
 
 ---
 
