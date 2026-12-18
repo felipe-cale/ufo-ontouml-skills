@@ -1,0 +1,212 @@
+{
+  "id": "example-project",
+  "type": "Project",
+  "name": "Exemplo técnico de biblioteca",
+  "description": "Modelo fictício para testar importação e persistência; não é ontologia de referência de biblioteca.",
+  "model": {
+    "id": "root",
+    "type": "Package",
+    "name": "Modelo",
+    "contents": [
+      {
+        "id": "library",
+        "type": "Package",
+        "name": "Biblioteca",
+        "contents": [
+          {
+            "id": "person",
+            "type": "Class",
+            "name": "Pessoa",
+            "description": "Pessoa humana; tipo que fornece identidade pessoal.",
+            "stereotype": "kind",
+            "isAbstract": false,
+            "isDerived": false,
+            "isExtensional": null,
+            "isPowertype": null,
+            "order": null,
+            "restrictedTo": [
+              "functional-complex"
+            ],
+            "literals": [],
+            "properties": []
+          },
+          {
+            "id": "copy",
+            "type": "Class",
+            "name": "ExemplarFisico",
+            "description": "Exemplar físico individual de uma publicação, com identidade persistente apesar de mudanças de proprietário.",
+            "stereotype": "kind",
+            "isAbstract": false,
+            "isDerived": false,
+            "isExtensional": null,
+            "isPowertype": null,
+            "order": null,
+            "restrictedTo": [
+              "functional-complex"
+            ],
+            "literals": [],
+            "properties": [
+              {
+                "id": "copy-code",
+                "type": "Property",
+                "name": "codigo",
+                "description": "Código de catalogação, não um princípio ontológico de identidade.",
+                "stereotype": null,
+                "propertyType": {
+                  "id": "text",
+                  "type": "Class"
+                },
+                "cardinality": "1",
+                "isDerived": false,
+                "isReadOnly": false,
+                "isOrdered": false,
+                "aggregationKind": "NONE",
+                "subsettedProperties": [],
+                "redefinedProperties": []
+              }
+            ]
+          },
+          {
+            "id": "text",
+            "type": "Class",
+            "name": "String",
+            "description": "Representação textual do código de catalogação.",
+            "stereotype": "datatype",
+            "isAbstract": false,
+            "isDerived": false,
+            "isExtensional": null,
+            "isPowertype": null,
+            "order": null,
+            "restrictedTo": [
+              "abstract"
+            ],
+            "literals": [],
+            "properties": []
+          },
+          {
+            "id": "owns",
+            "type": "Relation",
+            "name": "possui",
+            "description": "Associação simplificada de propriedade para demonstração técnica; o contexto jurídico não integra este exemplo.",
+            "stereotype": null,
+            "isAbstract": false,
+            "isDerived": false,
+            "properties": [
+              {
+                "id": "owner-end",
+                "type": "Property",
+                "name": "",
+                "description": "",
+                "stereotype": null,
+                "propertyType": {
+                  "id": "person",
+                  "type": "Class"
+                },
+                "cardinality": "0..1",
+                "isDerived": false,
+                "isReadOnly": false,
+                "isOrdered": false,
+                "aggregationKind": "NONE",
+                "subsettedProperties": [],
+                "redefinedProperties": []
+              },
+              {
+                "id": "copy-end",
+                "type": "Property",
+                "name": "",
+                "description": "",
+                "stereotype": null,
+                "propertyType": {
+                  "id": "copy",
+                  "type": "Class"
+                },
+                "cardinality": "0..*",
+                "isDerived": false,
+                "isReadOnly": false,
+                "isOrdered": false,
+                "aggregationKind": "NONE",
+                "subsettedProperties": [],
+                "redefinedProperties": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "diagrams": [
+    {
+      "id": "main-diagram",
+      "type": "Diagram",
+      "name": "Modelo conceitual",
+      "owner": {
+        "id": "root",
+        "type": "Package"
+      },
+      "contents": [
+        {
+          "id": "view-person",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "person",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "shape-person",
+            "type": "Rectangle",
+            "x": 60,
+            "y": 60,
+            "width": 300,
+            "height": 160
+          }
+        },
+        {
+          "id": "view-copy",
+          "type": "ClassView",
+          "modelElement": {
+            "id": "copy",
+            "type": "Class"
+          },
+          "shape": {
+            "id": "shape-copy",
+            "type": "Rectangle",
+            "x": 600,
+            "y": 60,
+            "width": 300,
+            "height": 160
+          }
+        },
+        {
+          "id": "view-owns",
+          "type": "RelationView",
+          "modelElement": {
+            "id": "owns",
+            "type": "Relation"
+          },
+          "source": {
+            "id": "view-person",
+            "type": "ClassView"
+          },
+          "target": {
+            "id": "view-copy",
+            "type": "ClassView"
+          },
+          "shape": {
+            "id": "path-owns",
+            "type": "Path",
+            "points": [
+              {
+                "x": 360,
+                "y": 140
+              },
+              {
+                "x": 600,
+                "y": 140
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

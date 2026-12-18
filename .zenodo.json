@@ -1,0 +1,31 @@
+{
+  "title": "UFO & OntoUML Agent Skills: Portable Conceptual Modeling Review and Native Visual Paradigm Automation",
+  "description": "Portable, agent-agnostic Agent Skills (guizzardi-ufo and ontouml-vpp) for ontology-driven conceptual modeling in UFO (UFO-A, UFO-B, UFO-C), OntoUML 2.0, MLT, M-OPL, and gUFO, paired with native headless Visual Paradigm (.vpp) automation and structural verification. Developed by Felipe Calé as part of the final project for the Ontology Engineering (Engenharia de Ontologias) course taught by Prof. Maria Luiza Machado Campos at PPGI / Instituto de Computação, Universidade Federal do Rio de Janeiro (UFRJ).",
+  "upload_type": "software",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Calé, Felipe",
+      "affiliation": "Universidade Federal do Rio de Janeiro (UFRJ) — Programa de Pós-Graduação em Informática (PPGI)"
+    }
+  ],
+  "keywords": [
+    "UFO",
+    "OntoUML",
+    "OntoUML 2.0",
+    "Ontology Engineering",
+    "Conceptual Modeling",
+    "Visual Paradigm",
+    "Agent Skills",
+    "gUFO",
+    "M-OPL",
+    "PROV-O"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24351412",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
