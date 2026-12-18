@@ -22,6 +22,9 @@ repository-code: "https://github.com/felipe-cale/ufo-ontouml-skills"
 license: Apache-2.0
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25364861"
+    description: "Archived snapshot of version v1.0.1 on Zenodo."
+  - type: doi
     value: "10.5281/zenodo.25364235"
     description: "Concept DOI representing all versions; always resolves to the latest archived release."
 keywords:

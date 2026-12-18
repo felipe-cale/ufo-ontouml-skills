@@ -147,8 +147,8 @@ Se utilizar estas skills em trabalhos acadêmicos ou projetos de modelagem conce
   year         = {2026},
   version      = {1.0.1},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25364235},
-  url          = {https://doi.org/10.5281/zenodo.25364235},
+  doi          = {10.5281/zenodo.25364861},
+  url          = {https://doi.org/10.5281/zenodo.25364861},
   note         = {Concept DOI: 10.5281/zenodo.25364235. Desenvolvido na disciplina de Engenharia de Ontologias (Profa. Maria Luiza Machado Campos), PPGI/UFRJ}
 }
 ```
