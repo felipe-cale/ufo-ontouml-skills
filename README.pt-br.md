@@ -145,10 +145,10 @@ Se utilizar estas skills em trabalhos acadêmicos ou projetos de modelagem conce
   author       = {Cal{\'e}, Felipe},
   title        = {UFO \& OntoUML Agent Skills: Portable Conceptual Modeling Review and Native Visual Paradigm Automation},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25364236},
-  url          = {https://doi.org/10.5281/zenodo.25364236},
+  doi          = {10.5281/zenodo.25364235},
+  url          = {https://doi.org/10.5281/zenodo.25364235},
   note         = {Concept DOI: 10.5281/zenodo.25364235. Desenvolvido na disciplina de Engenharia de Ontologias (Profa. Maria Luiza Machado Campos), PPGI/UFRJ}
 }
 ```

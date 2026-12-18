@@ -3,26 +3,24 @@ message: "If you use these skills, please cite them as below."
 type: software
 title: "UFO & OntoUML Agent Skills: Portable Conceptual Modeling Review and Native Visual Paradigm Automation"
 abstract: >-
-  Portable, agent-agnostic Agent Skills (guizzardi-ufo and ontouml-vpp) for
-  ontology-driven conceptual modeling in UFO (UFO-A, UFO-B, UFO-C), OntoUML 2.0,
-  MLT, M-OPL, and gUFO, paired with native headless Visual Paradigm (.vpp)
-  creation, inspection, Smart Coloring, and structural verification. Developed
-  as part of the final project for the Ontology Engineering (Engenharia de
-  Ontologias) course taught by Prof. Maria Luiza Machado Campos at PPGI/UFRJ.
+  Agent Skills created by Felipe Calé as an academic contribution for the final
+  project of the Ontology Engineering (Engenharia de Ontologias) course taught
+  by Prof. Maria Luiza Machado Campos at PPGI / Instituto de Computação, UFRJ.
+  The skills combine ontology-driven conceptual modeling review in UFO,
+  OntoUML 2.0, MLT, M-OPL, and gUFO with native Visual Paradigm automation
+  and structural verification, developed and applied in the ontological
+  evolution of the MyGlico glycemic diary reference model.
 authors:
   - family-names: "Calé"
     given-names: Felipe
     email: cale@ufrj.br
     affiliation: "Universidade Federal do Rio de Janeiro (UFRJ) — Programa de Pós-Graduação em Informática (PPGI)"
-version: 1.0.0
-date-released: "2026-12-18"
+version: 1.0.1
+date-released: "2026-12-17"
 url: "https://github.com/felipe-cale/ufo-ontouml-skills"
 repository-code: "https://github.com/felipe-cale/ufo-ontouml-skills"
 license: Apache-2.0
 identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25364236"
-    description: "Archived snapshot of version v1.0.0 on Zenodo."
   - type: doi
     value: "10.5281/zenodo.25364235"
     description: "Concept DOI representing all versions; always resolves to the latest archived release."
