@@ -1,5 +1,6 @@
 # UFO & OntoUML Agent Skills (`guizzardi-ufo` + `ontouml-vpp`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25364235.svg)](https://doi.org/10.5281/zenodo.25364235)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 [Português](README.pt-br.md) | **English**
@@ -138,8 +139,9 @@ If you use these skills in academic work or conceptual modeling projects, please
   year         = {2026},
   version      = {1.0.0},
   publisher    = {Zenodo},
-  url          = {https://github.com/felipe-cale/ufo-ontouml-skills},
-  note         = {Developed for the Ontology Engineering course (Prof. Maria Luiza Machado Campos), PPGI/UFRJ}
+  doi          = {10.5281/zenodo.25364236},
+  url          = {https://doi.org/10.5281/zenodo.25364236},
+  note         = {Concept DOI: 10.5281/zenodo.25364235. Developed for the Ontology Engineering course (Prof. Maria Luiza Machado Campos), PPGI/UFRJ}
 }
 ```
 
